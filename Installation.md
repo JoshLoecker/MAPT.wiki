@@ -52,4 +52,4 @@ If you are running this project on SciNet, these tools are already available. Ru
 You are now ready to use tools within the environment.
 
 [Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)  
-[Continue to Parameters & Configuration Files](https://github.com/JoshLoecker/MAPT/wiki/Parameters-&-Configuration-Files¡)
+[Continue to Parameters & Configuration Files](https://github.com/JoshLoecker/MAPT/wiki/Parameters-&-Configuration-Files)
