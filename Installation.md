@@ -1,4 +1,6 @@
-### Installation & Setup
+# Installation
+
+**NOTE**: If you are on SciNet, a conda environment already exists. It is located at `/project/brookings_minoin/conda-envs/mapt_pipeline`. Continue to Step 4 to learn how to activate the environment.
 
 This project was built and tested on [Singularity](https://singularity.lbl.gov/) version 3.7.0. Reproducibility and stability cannot be guaranteed on earlier versions
 
@@ -22,7 +24,6 @@ If you are running this project on SciNet, these tools are already available. Ru
       3) The easiest fix is simply cloning a new version of the pipeline. This can even be done in your home directory, as the pipeline is just 4M in size  
 
 3. Installing the environment
-   a. **Note**: If you are on SciNet, a conda environment already exists. It is located at `/project/brookings_minoin/conda-envs/mapt_pipeline`  
    b. On SciNet, storage space in your home directory is limited. It is [strongly recommended](https://scinet.usda.gov/guide/ceres/#quotas-on-home-and-project-directories) to store environments in your `/project` directory.
    c. By saving environments in your `/project` directory, it is possible for everyone on your team to use the same environment, even if multiple people are running jobs at the same time.  
    d. To create a new conda environment, execute the following inside the directory that was cloned in Step 2: `conda env create -f environment.yaml -p /project/YOUR_PROJECT_NAME/conda-envs/YOUR_ENVIRONMENT_NAME`
@@ -33,39 +34,22 @@ If you are running this project on SciNet, these tools are already available. Ru
    a. To activate the environment, its installation location must be known (from Step 3).  
       1) We will assume you have installed the environment under `/project/testing/conda-envs`, with the name of `my_environment`  
       2) This makes the full installation path equal to `/project/testing/conda-envs/my_environment`  
+	
    b. Execute `conda activate /project/testing/conda-envs/my_environment` to activate the conda environment
    c. By doing so, you now have access to all the tools installed within the environment
       1) An example of these tools include `NanoPlot`, `NanoFilt`, `minimap`, `spoa`, or `cutadapt`
 	  2) Running any of these command line tools with `--version` will show they are installed
-   d. If you see the full path to the environment before your username (i.e., `(/project/testing/conda-envs/my_environment) USERNAME /current/directory $`), please do the following
-     1) Edit the `.condarc` file by executing `nano ~/.condarc`
-	 2) Navigate to the bottom of the file and add `env_prompt: ({name})`
-	 3) Save the file with `CTRL + X` -> `y` -> `[ENTER]`
+	
+   d. If you see the full path to the environment before your username (i.e., `(/project/testing/conda-envs/my_environment) USERNAME /current/directory $`), please do the following  
+      1) Edit the `.condarc` file by executing `nano ~/.condarc`  
+      2) Navigate to the bottom of the file and add `env_prompt: ({name})`  
+      3) Save the file with `CTRL + X` -> `y` -> `[ENTER]`
    
    e. To deactivate the environment, type `conda deactivate`. 	
 
 
 
-You are now ready to use tools within the environment. 
+You are now ready to use tools within the environment.
 
-
-<br>
-<br>
-<br>
-
-  
-4. To be able to use the Guppy suite of tools, a singularity container is available
-   a. This container will be used by snakemake during its run.  
-   b. For more information, view Running Guppy in a Singularity Container at the bottom of this page
-5. The final step is to edit several lines within the `pipeline/config.yaml` file  
-    a. First, set the `results`, `basecall_files` (or `barcode_files`), `reference_database`, and `guppy_container` to their appropriate locations  
-	1) `results` is where you would like results of the pipeline to be stored.  
-	2) `basecall_files` holds your fast5/fastq files for Guppy.
-	   a) If you are going to skip basecalling and do only barcoding, the `basecall_files` config can be left empty (i.e. `""`)
-	3) `reference_database` is the database you will be using with MiniMap for alignments.  
-	4) `guppy_container` is the location of the guppy container you will be using.  
-		a) It can most likely be left as-is
-	
-	b. Set any other values required under the `DEFAULT VALUES` section.
-
-**NOTE**: Any values not changed during in the `pipeline/config.yaml` file will be used during the execution of the pipeline. **This can lead to unexpected outcomes**.
+[Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)
+[Continue to Parameters & Configuration Files](https://github.com/JoshLoecker/MAPT/wiki/Parameters-&-Configuration-Files)
