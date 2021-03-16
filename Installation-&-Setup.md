@@ -1,1 +1,0 @@
-This is the Installation & Setup page
