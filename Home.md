@@ -8,7 +8,7 @@ This page should get you up-and-running for this pipeline
 ### Getting Started
 - [Usage](https://www.github.com/JoshLoecker/MAPT/wiki/Usage): General usage of the pipeline and links to the software used
 - [Installation](https://github.com/JoshLoecker/MAPT/wiki/Installation): How to install the pipeline
-- [Parameters & Configuration Files](https://github.com/JoshLoecker/MAPT/wiki/Parameters-&-Configuration-Files): Explanation of the `config.yaml` file that holds your pipeline settings
+- [Parameters & Configuration Files](https://github.com/JoshLoecker/MAPT/wiki/Parameters-&-Configuration-Files): Explanation of the `config.yaml` file that holds your settings
 - [Running the Pipeline](https://github.com/JoshLoecker/MAPT/wiki/Running-the-Pipeline): How to execute the pipeline
 - [Updating the Pipeline](https://github.com/JoshLoecker/MAPT/wiki/Updating-the-Pipeline): How to update the pipeline
 - [Running Guppy in a Singularity Container](https://github.com/JoshLoecker/MAPT/wiki/Guppy-in-a-Singularity-Container): How to run guppy outside the pipeline, if you would like to do so
