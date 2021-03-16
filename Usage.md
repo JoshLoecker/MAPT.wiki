@@ -15,5 +15,5 @@ The following software will be used (not necessarily in this order, and this lis
 - [Plotly Graphs](https://plotly.com/)
 
 
-[Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)
+[Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)  
 [Continue to Installation](https://github.com/JoshLoecker/MAPT/wiki/Installation)

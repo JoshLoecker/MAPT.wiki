@@ -18,5 +18,5 @@ Input: `singularity exec /proejct/brookings_minion/guppy_container.sif guppy_bas
 Output: The processing of fast5 files directly under the `input_path` directory
 
 
-[Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)
+[Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)  
 [Continue to Example SLURM Scripts](https://github.com/JoshLoecker/MAPT/wiki/Example-SLURM-Scripts)

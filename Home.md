@@ -5,6 +5,12 @@ The sidebar (to the right) is always available, no matter which page you navigat
 
 This page should get you up-and-running for this pipeline
 
+
+### Naming
+This has been my most notable, and in-depth, project to date. As a result, I feel it should have a proper name. Due to the nature of this project revolving around mapping noisy microbial reads (hopefully) down to the species level, the following name seemed appropriate: Microbial Automated Processing Tool, or MAPT for short.
+
+
+
 ### Getting Started
 - [Usage](https://www.github.com/JoshLoecker/MAPT/wiki/Usage): General usage of the pipeline and links to the software used
 - [Installation](https://github.com/JoshLoecker/MAPT/wiki/Installation): How to install the pipeline

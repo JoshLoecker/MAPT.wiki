@@ -45,5 +45,5 @@ To perform a dry run, perform the following steps
 This will output a fair amount of information, showing which rules need to be completed. The pipeline can then be ran with SLURM by following the example scripts above
 
 
-[Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)
+[Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)  
 [Continue to Updating the Pipeline](https://github.com/JoshLoecker/MAPT/wiki/Updating-the-Pipeline)

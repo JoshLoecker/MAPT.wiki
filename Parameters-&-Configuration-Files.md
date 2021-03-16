@@ -82,5 +82,5 @@ Edit these values as you see fit.
 Values should not be blank (unless specified above that it is acceptable to be left blank) 
 While the Default Values can be left as-is (if desired), the main header values **should be changed**. If these are not changed, Snakemake does not know where your data is located. This will lead to unwanted outcomes
 
-[Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)
+[Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)  
 [Running the Pipeline](https://github.com/JoshLoecker/MAPT/wiki/Running-the-Pipeline)

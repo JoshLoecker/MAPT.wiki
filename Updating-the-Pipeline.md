@@ -20,5 +20,5 @@ Now, open the backup with `nano ~/config.yaml.backup` and copy your changes to t
 A better method of ensuring changes do not get overwritten has not been devised as of now.  
 Please note, changes to config.yaml are not common, and this wil not have to be done frequently.  
 
-[Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)
+[Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)  
 [Continue to Running Guppy in a Singularity Container](https://github.com/JoshLoecker/MAPT/wiki/Guppy-in-a-Singularity-Container)
