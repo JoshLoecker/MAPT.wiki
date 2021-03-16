@@ -10,6 +10,6 @@
    a. Expected Outcomes  
    b. Expected Runtimes  
    c. Potential Errors  
-5. Parameters & Editing Configuration Files  
+5. Parameters & Configuration Files  
 6. Notes to Future Maintainers  
 
