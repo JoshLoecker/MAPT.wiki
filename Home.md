@@ -6,8 +6,7 @@ The sidebar (to the right) is always available, no matter which page you navigat
 This page should get you up-and-running for this pipeline
 
 ### Getting Started
-- [Usage](https://www.github.com/JoshLoecker/MAPT/wiki/Usage)  
-  - General usage of the pipeline and links to the software used
+- [Usage](https://www.github.com/JoshLoecker/MAPT/wiki/Usage): General usage of the pipeline and links to the software used
 - [Installation](https://github.com/JoshLoecker/MAPT/wiki/Installation)  
   - How to install the pipeline
 - [Parameters & Configuration Files](https://github.com/JoshLoecker/MAPT/wiki/Parameters-&-Configuration-Files)
