@@ -12,6 +12,7 @@ This page should get you up-and-running for this pipeline
 - [Running the Pipeline](https://github.com/JoshLoecker/MAPT/wiki/Running-the-Pipeline): How to execute the pipeline
 - [Updating the Pipeline](https://github.com/JoshLoecker/MAPT/wiki/Updating-the-Pipeline): How to update the pipeline
 - [Running Guppy in a Singularity Container](https://github.com/JoshLoecker/MAPT/wiki/Guppy-in-a-Singularity-Container): How to run guppy outside the pipeline, if you would like to do so
+- [Example SLURM Scripts](https://github.com/JoshLoecker/MAPT/wiki/Example-SLURM-Scripts): SLURM Scripts to get you started on SciNet
 - [Sample Data](https://github.com/JoshLoecker/MAPT/wiki/Sample-Data): A series tutorials about what to expect with the pipeline to ensure you are set up properly
   - [Expected Outcomes](https://github.com/JoshLoecker/MAPT/wiki/Expected-Outcomes)
   - [Expected Runtimes](https://github.com/JoshLoecker/MAPT/wiki/Expected-runtimes)

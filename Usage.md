@@ -16,3 +16,4 @@ The following software will be used (not necessarily in this order, and this lis
 
 
 [Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)
+[Continue to Installation](https://github.com/JoshLoecker/MAPT/wiki/Installation)

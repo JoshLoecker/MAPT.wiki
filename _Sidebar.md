@@ -6,10 +6,11 @@
    a. Running the Pipeline  
    b. Updating the Pipeline  
    c. Guppy in Singularity  
-4. Example Data  
+4. Example SLURM Scripts  
+5. Example Data  
    a. Expected Outcomes  
    b. Expected Runtimes  
    c. Potential Errors  
-5. Parameters & Configuration Files  
-6. Notes to Future Maintainers  
+6. Parameters & Configuration Files  
+7. Notes to Future Maintainers  
 
