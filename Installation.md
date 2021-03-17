@@ -35,17 +35,18 @@ If you are running this project on SciNet, these tools are already available. Ru
       1) We will assume you have installed the environment under `/project/testing/conda-envs`, with the name of `my_environment`  
       2) This makes the full installation path equal to `/project/testing/conda-envs/my_environment`  
 	
-   b. Execute `conda activate /project/testing/conda-envs/my_environment` to activate the conda environment
-   c. By doing so, you now have access to all the tools installed within the environment
+   b. First, execute `conda init` to initialize conda for your shell. You will most likely have to log out and log back in to SciNet
+   c. Execute `conda activate /project/testing/conda-envs/my_environment` to activate the conda environment
+   d. By doing so, you now have access to all the tools installed within the environment
       1) An example of these tools include `NanoPlot`, `NanoFilt`, `minimap`, `spoa`, or `cutadapt`
 	  2) Running any of these command line tools with `--version` will show they are installed
 	
-   d. If you see the full path to the environment before your username (i.e., `(/project/testing/conda-envs/my_environment) USERNAME /current/directory $`), please do the following  
+   e. If you see the full path to the environment before your username (i.e., `(/project/testing/conda-envs/my_environment) USERNAME /current/directory $`), please do the following  
       1) Edit the `.condarc` file by executing `nano ~/.condarc`  
       2) Navigate to the bottom of the file and add `env_prompt: ({name})`  
       3) Save the file with `CTRL + X` -> `y` -> `[ENTER]`
    
-   e. To deactivate the environment, type `conda deactivate`. 	
+   f. To deactivate the environment, type `conda deactivate`. 	
 
 
 
