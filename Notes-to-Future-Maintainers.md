@@ -1,5 +1,3 @@
-# Notes to Future Maintainers
-
 This is for those that are going to be maintaining this codebase in the future. If you are not doing this, then this section can be disregarded.  
 If you would like to get this codebase into your own GitHub repository, perform the following  
 1. `git clone https://github.com/JoshLoecker/MAPT`  

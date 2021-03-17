@@ -1,5 +1,3 @@
-# Updating the Pipeline
-
 It may be worthwhile to ensure you have the latest version of the pipeline available by getting the latest changes from GitHub.  
 1. Navigate to the directory that you cloned the pipeline to  
 2. Within the pipeline directory, navigate the the `setup` folder  

@@ -1,5 +1,3 @@
-# Barcode Kits
-
 Below is a list of configurations available in Guppy Barcoder as of Tuesday, March 16, 2021  
 If you would like to use one of these configurations, simply copy the line and paste it under the `barcode: kit` section in the `config.yaml` file   
 This list was taken from the command `guppy_barcoder --print_kits`

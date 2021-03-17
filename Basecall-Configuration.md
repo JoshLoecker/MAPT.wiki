@@ -1,5 +1,3 @@
-# Basecall Configuration
-
 Below is a list of configurations available in Guppy Basecaller as of Tuesday, March 16, 2021  
 If you would like to use one of these configurations, simply copy the `config_name` and add `.cfg` after it.  
 Enter this name into the `basecall: configuration` section of the `config.yaml` file  

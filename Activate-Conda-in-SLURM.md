@@ -1,5 +1,3 @@
-# Activating Conda in SLURM
-
 View the [Simple SLURM Job](https://github.com/JoshLoecker/MAPT/wiki/Simple-SLURM-Job) for definitions on `#SBATCH`
 
 In this job we are going to be activating a conda environment within SLURM.  

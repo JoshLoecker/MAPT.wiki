@@ -1,5 +1,3 @@
-# Potential Errors
-
 This is a series of possible errors that may occur when trying to execute the pipeline
 
 ## Command Line Errors

@@ -1,5 +1,3 @@
-# Sample Data
-
 A series of sample data exists at `/home/joshua.loecker/project/examples`. It contains the pipeline, 2 fast5 files, and the expected output under the `results` folder  
 If you would like to test your configuration against a series of known output, this is the place to do it.  
 

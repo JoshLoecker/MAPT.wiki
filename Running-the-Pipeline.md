@@ -1,5 +1,3 @@
-# Running the Pipeline
-
 Two avenues exist for running the pipeline: [Interactive Runs](#Interactive-Runs) and [SLURM Jobs](#SLURM-Jobs)
 
 

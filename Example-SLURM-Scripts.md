@@ -1,5 +1,3 @@
-# Example SLURM Scripts
-
 More defined SLURM scripts  
 1. [Simple SLURM Job](https://github.com/JoshLoecker/MAPT/wiki/Simple-SLURM-Job)
 2. [Activating Conda in SLURM](https://github.com/JoshLoecker/MAPT/wiki/Activate-Conda-in-SLURM)

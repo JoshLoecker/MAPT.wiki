@@ -1,5 +1,3 @@
-# Simple SLURM Job
-
 Below is a very simple SLURM script, that performs the following  
 1. `#SBATCH`
    a. `--job-name`: Defines a job name of "Simple Job"

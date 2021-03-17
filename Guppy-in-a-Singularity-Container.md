@@ -1,5 +1,3 @@
-# Guppy in a Singularity Container
-
 Guppy currently exists in a Singularity container for its ease of use, reproducibility, and separation from SciNet's own packages.  
 If you would like to use any of Guppy's software (basecalling, barcoding, etc.), simply perform the following  
 

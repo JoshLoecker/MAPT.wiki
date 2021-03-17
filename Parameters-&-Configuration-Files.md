@@ -1,5 +1,3 @@
-# Parameters & Configuration Files
-
 *Note: Please view the [Installation](https://github.com/JoshLoecker/MAPT/wiki/Installation) section, as this portion requires files from GitHub*
 
 Within the `MAPT` directory that was downloaded in Step 2 from the Installation Wiki section, the following structure exists

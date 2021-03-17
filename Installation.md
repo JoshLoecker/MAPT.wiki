@@ -1,5 +1,3 @@
-# Installation
-
 **NOTE**: If you are on SciNet, a conda environment already exists. It is located at `/project/brookings_minoin/conda-envs/mapt_pipeline`. Continue to Step 4 to learn how to activate the environment.
 
 This project was built and tested on [Singularity](https://singularity.lbl.gov/) version 3.7.0. Reproducibility and stability cannot be guaranteed on earlier versions

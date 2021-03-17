@@ -1,5 +1,3 @@
-# MAPT
-
 Welcome to the MAPT Wiki. This is the home page, and provides a sort of home-base for viewing documentation.
 The sidebar (to the right) is always available, no matter which page you navigate to.
 
