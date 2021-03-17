@@ -1,4 +1,5 @@
-# Table of Contents
+## Table of Contents
+--------------------
 1. [Usage](https://www.github.com/JoshLoecker/MAPT/wiki/Usage)
 2. [Installation](https://github.com/JoshLoecker/MAPT/wiki/Installation)
 3. [Parameters & Configuration Files](https://github.com/JoshLoecker/MAPT/wiki/Parameters-&-Configuration-Files)
