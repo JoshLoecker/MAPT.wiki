@@ -1,0 +1,1 @@
+How to copy to tmpdir for potential faster analysis
