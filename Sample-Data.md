@@ -3,8 +3,7 @@ If you would like to test your configuration against a series of known output, t
 
 Additional Links
 1. [Expected Outcomes](https://github.com/JoshLoecker/MAPT/wiki/Expected-Outcomes)
-2. [Expected Runtimes](https://github.com/JoshLoecker/MAPT/wiki/Expected-runtimes)
-3. [Potential Errors](https://github.com/JoshLoecker/MAPT/wiki/Potential-errors)
+2. [Potential Errors](https://github.com/JoshLoecker/MAPT/wiki/Potential-errors)
 
 ## Quick Analysis
 Quick comparisons can be made here. Below is a list of folder sizes from the data located at `/project/brookings_minion/examples/results`  
