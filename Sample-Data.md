@@ -54,7 +54,7 @@ Note: Once the run has started, it should only take ~15-20 minutes to complete (
 
 A few SLURM scripts do exist, under the `/project/brookings_minion/examples/slurm` directory. If you are unfamiliar with SLURM,
 this may be an opportunity to write a SLURM script and check it against a known file.
-Use the two scripts, [Starting Snakemake in SLURM](https://github.com/JoshLoecker/wiki/Starting-snakemake-in-SLURM) and [Activate Conda in SLURM](https://github.com/JoshLoecker/wiki/Activate-Conda-in-SLURM), to get started with writing your own
+Use the two scripts, [Starting Snakemake in SLURM](https://github.com/JoshLoecker/MAPT/wiki/Starting-Snakemake-in-SLURM) and [Activate Conda in SLURM](https://github.com/JoshLoecker/MAPT/wiki/Activate-Conda-in-SLURM), to get started with writing your own
 
 
 [Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)  
