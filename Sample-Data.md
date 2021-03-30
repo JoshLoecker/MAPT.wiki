@@ -33,26 +33,28 @@ Note: Once the run has started, it should only take ~15-20 minutes to complete (
    a. `results: "/90daydata/brookings_minion/$USER_scratch`  
    b. `basecall_files: "/project/brookings_minion/examples/fast5"`  
    c. `reference_database: "/project/brookings_minion/reference_databases/zymogen_reference.fasta"`  
-   d. The following parameters can remain as-is  
+   d. The remaining parameters can remain as-is  
    
-4. Request a GPU node with: `srun --pty --partition gpu-low --time 01:00:00 --ntasks 1 --nodes 1 /bin/bash`    
-   a. This gives us 1 hour with one thread of the GPU    
+4. Request a GPU node with: `srun --pty --partition gpu-low --time 01:00:00 --ntasks 72 --nodes 1 /bin/bash`    
+   a. This gives us 1 hour with all available threads of the GPU. Depending on availability, you may need to check back later for GPU access  
    b. `srun`: Call srun  
    c. `--pty`: When we enter the node, bring all stdout/stderr to the terminal window  
    d. `--partition gpu-low`: Request the GPU node. A list of nodes can be [seen here](https://scinet.usda.gov/guide/ceres/#partitions-or-queues)  
    e. `--time 01:00:00`: Request one hour (format is in hh:mm:ss)  
-   f. `--ntasks 1`: The number of threads per node to request  
+   f. `--ntasks 72`: The number of threads per node to request  
    g. `--nodes 1`: The number of nodes to request. The GPU has 2 nodes, at 36 threads each  
    h. `/bin/bash`: The command to execute with `srun`. This is what gives us control of the node  
    
 5. Activate the conda environment: `conda activate /project/brookings_minion/conda-envs/mapt_pipeline`  
-6. Execute the pipeline: `snakemake --cores 1 --use-singularity --singularity-args="--nv"`
-   a. `snakemake`: Call snakemake
-   b. `--cores 1`: Specify to use one core (this is all we requested from SLURM in Step 4)
-   c. `--use-singularity`: Use singularity. This is required for Guppy
-   d. `--singularity-args="--nv"`: Allow snakemake to pass the GPU into the singularity container. This is required for Guppy's GPU basecalling
+6. Execute the pipeline: `snakemake --cores 1 --use-singularity --singularity-args="--nv"`  
+   a. `snakemake`: Call snakemake  
+   b. `--cores all`: Use all cores available (maximum is `--ntasks` * `--nodes` from Step 4   
+   c. `--use-singularity`: Use singularity. This is required for Guppy  
+   d. `--singularity-args="--nv"`: Allow snakemake to pass the GPU into the singularity container. This is required for Guppy's GPU basecalling  
 
-There are currently no SLURM scripts to run a test on this data, but it is a great opportunity to practice if you are unfamiliar with SLURM.  
+
+A few SLURM scripts do exist, under the `/project/brookings_minion/examples/slurm` directory. If you are unfamiliar with SLURM,
+this may be an opportunity to write a SLURM script and check it against a known file.
 Use the two scripts, [Starting Snakemake in SLURM](https://github.com/JoshLoecker/wiki/Starting-snakemake-in-SLURM) and [Activate Conda in SLURM](https://github.com/JoshLoecker/wiki/Activate-Conda-in-SLURM), to get started with writing your own
 
 
