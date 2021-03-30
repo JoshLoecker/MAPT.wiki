@@ -8,9 +8,9 @@ Git and Miniconda are required to download the pipeline and create a new Conda e
 [Download miniconda](https://docs.conda.io/en/latest/miniconda.html)
 
 If you are running this project on SciNet, these tools are already available. Run the following commands to check their versions
-`singularity --version`
-`git --version`
-`conda --version`
+`singularity --version`  
+`git --version`  
+`conda --version`  
 
 1. [Log in to SciNet](https://scinet.usda.gov/guide/ceres/#logging-in-to-scinet)
 2. In your home directory, clone the GitHub repo  
