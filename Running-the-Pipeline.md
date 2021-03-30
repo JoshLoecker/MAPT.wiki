@@ -3,12 +3,14 @@ Two avenues exist for running the pipeline: [Interactive Runs](#Interactive-Runs
 
 ## Interactive Runs
 
-Interactive runs are useful if you would like to see the output of the pipeline as it runs.    
-However, if the SSH connection to SciNet fails, the pipeline will exit immediately.  
-Despite this, if you have a short job interactive runs can be useful if you would like to ensure your job is running successfully.  
-Follow [this guide from SciNet](https://scinet.usda.gov/guide/ceres/#interactive-mode) for help on how to set up an interactive run  
-A list of available partitions and queues can be [found here](https://scinet.usda.gov/guide/ceres/#partitions-or-queues)  
-In short, the following structure should be used: `srun --pty -p [QUEUE_CHOICE] -t hh:mm:ss -n [TASKS] -N [NODES] /bin/bash -l`  
+Interactive runs are useful if you would like to see the output of the pipeline as it runs.
+However, if the SSH connection to SciNet fails, the pipeline will exit immediately.
+Despite this, if you have a short job interactive runs can be useful if you would like to ensure your job is running successfully.
+
+Follow [this guide from SciNet](https://scinet.usda.gov/guide/ceres/#interactive-mode) for help on how to set up an interactive run
+A list of available partitions and queues can be [found here](https://scinet.usda.gov/guide/ceres/#partitions-or-queues)
+
+In short, the following structure should be used: `srun --pty -p [QUEUE_CHOICE] -t hh:mm:ss -n [TASKS] -N [NODES] /bin/bash -l`
 Once you are logged in to a compute node, simply run `snakemake -j all` in the MAPT directory that was [downloaded from GitHub](https://github.com/JoshLoecker/MAPT/wiki/Installation). Ensure you have [modified all required parameters](https://github.com/JoshLoecker/MAPT/wiki/Parameters-&-Configuration-Files)
 
 ## SLURM Jobs
