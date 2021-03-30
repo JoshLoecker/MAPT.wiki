@@ -19,7 +19,6 @@ This has been my most notable, and in-depth, project to date. As a result, I fee
 - [Example SLURM Scripts](https://github.com/JoshLoecker/MAPT/wiki/Example-SLURM-Scripts): SLURM Scripts to get you started on SciNet
 - [Sample Data](https://github.com/JoshLoecker/MAPT/wiki/Sample-Data): A series tutorials about what to expect with the pipeline to ensure you are set up properly
   - [Expected Outcomes](https://github.com/JoshLoecker/MAPT/wiki/Expected-Outcomes)
-  - [Expected Runtimes](https://github.com/JoshLoecker/MAPT/wiki/Expected-runtimes)
   - [Potential Errors](https://github.com/JoshLoecker/MAPT/wiki/Potential-errors)
 - [Notes to Future Maintainers](https://github.com/JoshLoecker/MAPT/wiki/Notes-to-Future-Maintainers): Notes to those that may be maintaining this pipeline in the future
 
