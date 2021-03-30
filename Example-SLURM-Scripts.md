@@ -2,7 +2,6 @@ More defined SLURM scripts
 1. [Simple SLURM Job](https://github.com/JoshLoecker/MAPT/wiki/Simple-SLURM-Job)
 2. [Activating Conda in SLURM](https://github.com/JoshLoecker/MAPT/wiki/Activate-Conda-in-SLURM)
 3. [Starting Snakemake in SLURM](https://github.com/JoshLoecker/MAPT/wiki/Starting-Snakemake-in-SLURM)
-4. [Copying to TMPDIR](https://github.com/JoshLoecker/MAPT/wiki/Copying-to-TMPDIR)
 
 This section is to be a base for example SLURM scripts. The basis for a SLURM script is as follows
 `#SBATCH` defines parameters to be used with SLURM. For additional options, [see this guide](https://osirim.irit.fr/site/en/articles/sbatch-options)
