@@ -25,8 +25,7 @@ For more SBATCH options, [see this guide](https://osirim.irit.fr/site/en/article
 - [Example SLURM Scripts](https://github.com/JoshLoecker/MAPT/wiki/Example-SLURM-Scripts)  
    - [Simple SLURM Job](https://github.com/JoshLoecker/MAPT/wiki/Simple-SLURM-Job)  
    - [Activate conda in SLURM](https://github.com/JoshLoecker/MAPT/wiki/Activate-Conda-in-SLURM)  
-   - [Starting snakemake in SLURM](https://github.com/JoshLoecker/MAPT/wiki/Starting-snakemake-in-SLURM)  
-   - [Copying to TMPDIR](https://github.com/JoshLoecker/MAPT/wiki/Copying-to-TMPDIR)
+   - [Starting snakemake in SLURM](https://github.com/JoshLoecker/MAPT/wiki/Starting-snakemake-in-SLURM)
 
 ## Dry Runs
 
