@@ -9,7 +9,7 @@ Despite this, if you have a short job interactive runs can be useful if you woul
 Follow [this guide from SciNet](https://scinet.usda.gov/guide/ceres/#interactive-mode) for help on how to set up an interactive run  
 A list of available partitions and queues can be [found here](https://scinet.usda.gov/guide/ceres/#partitions-or-queues)  
 In short, the following structure should be used: `srun --pty -p [QUEUE_CHOICE] -t hh:mm:ss -n [TASKS] -N [NODES] /bin/bash -l`  
-
+Once you are logged in to a compute node, simply run `snakemake -j all` in the MAPT directory that was [downloaded from GitHub](https://github.com/JoshLoecker/MAPT/wiki/Installation). Ensure you have [modified all required parameters](https://github.com/JoshLoecker/MAPT/wiki/Parameters-&-Configuration-Files)
 
 ## SLURM Jobs
 
@@ -24,8 +24,7 @@ For more SBATCH options, [see this guide](https://osirim.irit.fr/site/en/article
    - [Simple SLURM Job](https://github.com/JoshLoecker/MAPT/wiki/Simple-SLURM-Job)  
    - [Activate conda in SLURM](https://github.com/JoshLoecker/MAPT/wiki/Activate-Conda-in-SLURM)  
    - [Starting snakemake in SLURM](https://github.com/JoshLoecker/MAPT/wiki/Starting-snakemake-in-SLURM)  
-   - [Copying to TMPDIR](https://github.com/JoshLoecker/MAPT/wiki/Copying-to-TMPDIR)  
-	
+   - [Copying to TMPDIR](https://github.com/JoshLoecker/MAPT/wiki/Copying-to-TMPDIR)
 
 ## Dry Runs
 

@@ -1,22 +1,9 @@
 *Note: Please view the [Installation](https://github.com/JoshLoecker/MAPT/wiki/Installation) section, as this portion requires files from GitHub*
 
-Within the `MAPT` directory that was downloaded in Step 2 from the Installation Wiki section, the following structure exists
 
-```
-MAPT
--- | Example Slurm Scripts
--- | scripts
--- | setup
--- | statistics
--- | config.yaml
--- | environment.yaml
--- | README.md
--- | Snakefile
-```
+The main target of interest in this section of the Wiki is the file `config.yaml` (hereby known as the config file). It contains settings Snakemake will use when running the pipleine
 
-The main target of interest in this section of the Wiki is the file `config.yaml` (hereby known as the config file). It contains settings Snakemake will pull from when running the pipleine
-
-Within the config file are a few main headers, `results`, `basecall_files`, `barcode_files`, and `reference_database`
+Within the config file are a few main headers: `results`, `basecall_files`, `barcode_files`, and `reference_database`
 
 1. `results`  
    a. This is the directory you would like to save your results into. It can have any name, and the results of Snakemake will end in this directory.    
@@ -37,11 +24,11 @@ Within the config file are a few main headers, `results`, `basecall_files`, `bar
 	
    c. As with `results`, it can end in any directory. `.fastq` files are the input files basecalling is searching for  
    d. It may or may not have a trailing slash (`/`). This is your preference.  
-4. `reference_database`
-   a. This is the location of the reference database
-   b. As of now, three reference databases exist under the `/project/brookings_minoin/reference_databases` directory
-   c. These databases are `silva_reference.fasta`, `zymogen_reference.fasta`, and `zymogen_modified_reference.fasta`
-   d. As of now, the pipeline defaults to using `zymogen_reference.fasta`.
+4. `reference_database`  
+   a. This is the location of the reference database  
+   b. As of now, three reference databases exist under the `/project/brookings_minoin/reference_databases` directory  
+   c. These databases are `silva_reference.fasta`, `zymogen_reference.fasta`, and `zymogen_modified_reference.fasta`  
+   d. As of now, the pipeline defaults to using `zymogen_reference.fasta`.  
    
 
 Following this, is a section named `# -------- DEFAULT VALES --------`  
@@ -64,7 +51,7 @@ This section has values that are (on average) acceptable for running the pipelin
    a. `error_rate`: The maximum error allowed when trimming reads. Should be between 0 and 1  
    b. `three_prime_adapter`: The sequence of an adapter ligated to the 3' end. The adapter and following bases are trimmed. If a '$' character is appended ('anchoring'), the adapter is only found if it is a suffix of the read.  
    c. `five_prime_adapter`: Sequence of an adapter ligated to the 5' end. The adapter and any preceding bases are trimmed. Partial matches at the 5' end are allowed. If a '^' character is prepended ('anchoring'), the adapter is only found if it is a prefix of the read.  
-6. `isONclust`
+6. `isONclust`  
    a. `aligned_threshold`: Minimum aligned fraction of read to be included in cluster. Aligned identity depends on the quality of the read.   
    b. `min_fraction`: Minimum fraction of minimizers shared compared to best hit, in order to continue mapping.  
    c. `mapped_threshold`: Minimum mapped fraction of read to be included in cluster. The density of minimizers to classify a region as mapped depends on quality of the read  

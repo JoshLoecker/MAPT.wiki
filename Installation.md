@@ -4,7 +4,7 @@ This project was built and tested on [Singularity](https://singularity.lbl.gov/)
 
 Git and Miniconda are required to download the pipeline and create a new Conda environment with the required software
 
-[Download git](https://git-scm.com/downloads)
+[Download git](https://git-scm.com/downloads)  
 [Download miniconda](https://docs.conda.io/en/latest/miniconda.html)
 
 If you are running this project on SciNet, these tools are already available. Run the following commands to check their versions
