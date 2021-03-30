@@ -24,4 +24,4 @@ This has been my most notable, and in-depth, project to date. As a result, I fee
 
 	
 ### Support
-If you need help or have questions, please [open a new issue](https://github.com/JoshLoecker/MAPT/issues)
+If you need help, have questions, or have feature ideas please [open a new issue](https://github.com/JoshLoecker/MAPT/issues)
