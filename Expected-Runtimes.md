@@ -5,7 +5,7 @@ The entire workflow can be ran by utilizing the `slurm_governor.slurm` file, fou
 
 You should first edit this file, **only** modifying the line that starts with `MAPT_DIR`. This should be modified to the location
 of the pipeline you are testing. Within your own pipeline directory, follow the instructions under 
-(Sample Data - Running Your Own Tests)[https://github.com/JoshLoecker/MAPT/wiki/Sample-Data#Running-Your-Own-Tests]
+[Sample Data - Running Your Own Tests](https://github.com/JoshLoecker/MAPT/wiki/Sample-Data#Running-Your-Own-Tests)
 
 [Return to Wiki Homepage](https://github.com/JoshLoecker/MAPT/wiki)  
 [Continue to Potential Errors](https://github.com/JoshLoecker/MAPT/wiki/Potential-errors)
