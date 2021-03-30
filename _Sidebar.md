@@ -8,6 +8,6 @@
 6. [Guppy in a Singularity Container](https://github.com/JoshLoecker/MAPT/wiki/Guppy-in-a-Singularity-Container)
 7. [Example SLURM Scripts](https://github.com/JoshLoecker/MAPT/wiki/Example-SLURM-Scripts)
 8. [Sample Data](https://github.com/JoshLoecker/MAPT/wiki/Sample-Data)  
-   a. [Expected Outcomes](https://github.com/JoshLoecker/MAPT/wiki/Expected-Outcomes)
+   a. [Expected Outcomes](https://github.com/JoshLoecker/MAPT/wiki/Expected-Outcomes)  
    b. [Potential Errors](https://github.com/JoshLoecker/MAPT/wiki/Potential-errors)  
 9. [Notes to Future Maintainers](https://github.com/JoshLoecker/MAPT/wiki/Notes-to-Future-Maintainers)
